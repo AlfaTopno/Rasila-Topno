@@ -1,0 +1,5 @@
+{
+  "name": "Petrol Pump Daily Record",
+  "description": "A professional offline record management app for petrol pump owners and staff with shift-wise tracking, PDF reports, and voice summaries.",
+  "requestFramePermissions": []
+}
